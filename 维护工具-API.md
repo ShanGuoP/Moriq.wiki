@@ -1,16 +1,5 @@
 # 维护工具 API
 
-<cite>
-**本文引用的文件**   
-- [backup.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/maintenance/backup.rs)
-- [orphans.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/maintenance/orphans.rs)
-- [storage.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/maintenance/storage.rs)
-- [purge.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/maintenance/purge.rs)
-- [maintenance.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/maintenance/maintenance.rs)
-- [maintenance.rs（应用层）](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/maintenance.rs)
-- [recovery.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/transfer/recovery.rs)
-</cite>
-
 ## 目录
 1. [引言](#引言)
 2. [项目结构](#项目结构)

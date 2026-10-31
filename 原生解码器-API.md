@@ -1,17 +1,5 @@
 # 原生解码器 API
 
-<cite>
-**本文引用的文件**   
-- [native.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/media/native.rs)
-- [build.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/build.rs)
-- [wic-worker.cpp](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/native/wic-worker.cpp)
-- [raw-worker.cpp](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/native/raw-worker.cpp)
-- [raw-budget.h](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/native/raw-budget.h)
-- [codec-runner.cpp](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/native/codec-runner.cpp)
-- [video-worker.cpp](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/native/video-worker.cpp)
-- [raw-worker-portable.cpp](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/native/raw-worker-portable.cpp)
-</cite>
-
 ## 目录
 1. [简介](#简介)
 2. [项目结构](#项目结构)

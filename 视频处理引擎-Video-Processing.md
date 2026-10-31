@@ -1,16 +1,5 @@
 # 视频处理引擎（Video Processing）
 
-<cite>
-**本文引用的文件**   
-- [video.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/media/video.rs)
-- [video-worker.cpp](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/native/video-worker.cpp)
-- [video_probe.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/examples/video_probe.rs)
-- [prepare-codecs.ps1](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/scripts/prepare-codecs.ps1)
-- [export.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/transfer/export.rs)
-- [ARCHITECTURE.md](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/ARCHITECTURE.md)
-- [lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/lib.rs)
-</cite>
-
 ## 目录
 1. [简介](#简介)
 2. [项目结构与职责边界](#项目结构与职责边界)

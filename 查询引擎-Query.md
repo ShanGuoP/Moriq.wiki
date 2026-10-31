@@ -1,14 +1,5 @@
 # 查询引擎（Query）
 
-<cite>
-**本文引用的文件**   
-- [crates/moriq-library/src/catalog/query.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/catalog/query.rs)
-- [crates/moriq-library/src/catalog/workspace.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/catalog/workspace.rs)
-- [crates/moriq-library/src/media/metadata.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/media/metadata.rs)
-- [crates/moriq-library/src/catalog/rules.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/catalog/rules.rs)
-- [crates/moriq-library/src/database/schema.sql](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/database/schema.sql)
-</cite>
-
 ## 目录
 1. [引言](#引言)
 2. [项目结构](#项目结构)

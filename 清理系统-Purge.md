@@ -1,15 +1,5 @@
 # 清理系统 (Purge)
 
-<cite>
-**本文引用的文件**   
-- [purge.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/maintenance/purge.rs)
-- [synco.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/transfer/synco.rs)
-- [recovery.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/transfer/recovery.rs)
-- [journal.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/database/journal.rs)
-- [project_deletion.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/catalog/project_deletion.rs)
-- [deletion.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/deletion.rs)
-</cite>
-
 ## 目录
 1. [引言](#引言)
 2. [项目结构](#项目结构)

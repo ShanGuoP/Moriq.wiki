@@ -1,17 +1,5 @@
 # 媒体缓存 API
 
-<cite>
-**本文引用的文件**   
-- [crates/moriq-library/src/media/cache.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/media/cache.rs)
-- [crates/moriq-library/src/media/media.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/media/media.rs)
-- [crates/moriq-library/src/media/access.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/media/access.rs)
-- [crates/moriq-library/src/media/resize.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/media/resize.rs)
-- [crates/moriq-library/src/media/video.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/media/video.rs)
-- [crates/moriq-app/src/cache.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/cache.rs)
-- [crates/moriq-app/src/maintenance.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/maintenance.rs)
-- [crates/moriq-ui/src/storage.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/storage.rs)
-</cite>
-
 ## 目录
 1. [简介](#简介)
 2. [项目结构](#项目结构)

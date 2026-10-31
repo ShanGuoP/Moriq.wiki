@@ -1,13 +1,5 @@
 # 领域模型 API
 
-<cite>
-**本文引用的文件**   
-- [crates/moriq-domain/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/src/lib.rs)
-- [crates/moriq-domain/src/ai.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/src/ai.rs)
-- [crates/moriq-domain/src/jobs.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/src/jobs.rs)
-- [crates/moriq-domain/Cargo.toml](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/Cargo.toml)
-</cite>
-
 ## 目录
 1. [简介](#简介)
 2. [项目结构与定位](#项目结构与定位)

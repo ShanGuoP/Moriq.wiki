@@ -1,14 +1,5 @@
 # Library 核心 API
 
-<cite>
-**本文引用的文件**   
-- [crates/moriq-library/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/lib.rs)
-- [crates/moriq-library/src/library/core.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/library/core.rs)
-- [crates/moriq-library/src/library/lifecycle.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/library/lifecycle.rs)
-- [crates/moriq-library/examples/smoke_library.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/examples/smoke_library.rs)
-- [apps/desktop/src/main.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/apps/desktop/src/main.rs)
-</cite>
-
 ## 目录
 1. [引言](#引言)
 2. [项目结构](#项目结构)

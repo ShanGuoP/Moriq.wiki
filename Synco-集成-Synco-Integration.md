@@ -1,16 +1,5 @@
 # Synco 集成 (Synco Integration)
 
-<cite>
-**本文引用的文件**   
-- [ARCHITECTURE.md](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/ARCHITECTURE.md)
-- [crates/moriq-synco/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-synco/src/lib.rs)
-- [crates/moriq-synco/Cargo.toml](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-synco/Cargo.toml)
-- [crates/moriq-library/src/transfer/synco.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/transfer/synco.rs)
-- [crates/moriq-domain/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/src/lib.rs)
-- [crates/moriq-app/src/interop.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/interop.rs)
-- [crates/moriq-ui/src/polling.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/polling.rs)
-</cite>
-
 ## 目录
 1. [简介](#简介)
 2. [项目结构与职责边界](#项目结构与职责边界)

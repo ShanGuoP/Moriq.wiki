@@ -1,18 +1,5 @@
 # Synco 服务集成
 
-<cite>
-**本文引用的文件**   
-- [moriq-library/transfer/synco.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/transfer/synco.rs)
-- [moriq-synco/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-synco/src/lib.rs)
-- [moriq-app/interop.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/interop.rs)
-- [ARCHITECTURE.md](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/ARCHITECTURE.md)
-- [schema.sql](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/database/schema.sql)
-- [migration_5.sql](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/database/migrations/migration_5.sql)
-- [migration_19.sql](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/database/migrations/migration_19.sql)
-- [polling.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/polling.rs)
-- [manage.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/manage.rs)
-</cite>
-
 ## 目录
 1. [简介](#简介)
 2. [项目结构与职责边界](#项目结构与职责边界)

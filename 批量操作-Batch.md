@@ -1,15 +1,5 @@
 # 批量操作 (Batch)
 
-<cite>
-**本文引用的文件**
-- [batch.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/catalog/batch.rs)
-- [lib.rs（领域模型）](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/src/lib.rs)
-- [project_isolation.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/catalog/project_isolation.rs)
-- [jobs.rs（后台任务）](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/tasks/jobs.rs)
-- [batch.rs（UI 适配层）](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/batch.rs)
-- [mod.rs（批量编辑状态机）](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/features/batch/mod.rs)
-</cite>
-
 ## 目录
 1. [引言](#引言)
 2. [项目结构定位](#项目结构定位)

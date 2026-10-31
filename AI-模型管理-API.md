@@ -1,20 +1,5 @@
 # AI 模型管理 API
 
-<cite>
-**本文引用的文件**   
-- [moriq-ai/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ai/src/lib.rs)
-- [moriq-ai/src/models.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ai/src/models.rs)
-- [moriq-ai/src/runtime.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ai/src/runtime.rs)
-- [moriq-ai/src/llama.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ai/src/llama.rs)
-- [moriq-runtime/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-runtime/src/lib.rs)
-- [moriq-domain/src/ai.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/src/ai.rs)
-- [moriq-app/src/inference.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/inference.rs)
-- [workers/ai/models.json](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/workers/ai/models.json)
-- [scripts/prepare-ai-runtime.ps1](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/scripts/prepare-ai-runtime.ps1)
-- [scripts/ai-runtime-files.ps1](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/scripts/ai-runtime-files.ps1)
-- [ARCHITECTURE.md](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/ARCHITECTURE.md)
-</cite>
-
 ## 目录
 1. [引言](#引言)
 2. [项目结构](#项目结构)

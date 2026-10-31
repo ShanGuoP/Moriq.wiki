@@ -1,17 +1,5 @@
 # 导出系统（Export System）
 
-<cite>
-**本文引用的文件**   
-- [crates/moriq-library/src/transfer/export.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/transfer/export.rs)
-- [crates/moriq-library/src/transfer/export_metadata.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/transfer/export_metadata.rs)
-- [crates/moriq-ui/src/export.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/export.rs)
-- [crates/moriq-domain/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/src/lib.rs)
-- [crates/moriq-app/src/catalog.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/catalog.rs)
-- [crates/moriq-app/src/export_budget_tests.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/export_budget_tests.rs)
-- [crates/moriq-library/src/tasks/jobs.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/tasks/jobs.rs)
-- [crates/moriq-library/src/tasks/cancel.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/tasks/cancel.rs)
-</cite>
-
 ## 目录
 1. [引言](#引言)
 2. [项目结构](#项目结构)

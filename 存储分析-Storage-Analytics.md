@@ -1,14 +1,5 @@
 # 存储分析 (Storage Analytics)
 
-<cite>
-**本文引用的文件**   
-- [crates/moriq-library/src/maintenance/storage.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/maintenance/storage.rs)
-- [crates/moriq-domain/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/src/lib.rs)
-- [crates/moriq-app/src/maintenance.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/maintenance.rs)
-- [crates/moriq-ui/src/storage.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ui/src/storage.rs)
-- [crates/moriq-library/src/tests/storage_regression_tests.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/tests/storage_regression_tests.rs)
-</cite>
-
 ## 目录
 1. [简介](#简介)
 2. [项目结构中的存储分析位置](#项目结构中的存储分析位置)

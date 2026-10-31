@@ -1,14 +1,5 @@
 # 备份系统 (Backup)
 
-<cite>
-**本文引用的文件**   
-- [crates/moriq-library/src/maintenance/backup.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/maintenance/backup.rs)
-- [crates/moriq-app/src/maintenance.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/maintenance.rs)
-- [crates/moriq-app/src/backup_tests.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/backup_tests.rs)
-- [crates/moriq-library/src/library/core.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/library/core.rs)
-- [crates/moriq-library/src/transfer/recovery.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/transfer/recovery.rs)
-</cite>
-
 ## 目录
 1. [简介](#简介)
 2. [项目结构与职责划分](#项目结构与职责划分)

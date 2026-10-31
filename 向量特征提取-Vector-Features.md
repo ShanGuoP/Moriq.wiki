@@ -1,21 +1,5 @@
 # 向量特征提取
 
-<cite>
-**本文引用的文件**   
-- [crates/moriq-library/src/media/vector.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/media/vector.rs)
-- [crates/moriq-library/src/ai/similarity.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/ai/similarity.rs)
-- [crates/moriq-library/src/ai/analysis.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/ai/analysis.rs)
-- [crates/moriq-library/src/ai/qwen_faces.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/ai/qwen_faces.rs)
-- [crates/moriq-library/src/ai/portraits.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/ai/portraits.rs)
-- [crates/moriq-library/src/retrieval/mod.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/retrieval/mod.rs)
-- [crates/moriq-retrieval/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-retrieval/src/lib.rs)
-- [crates/moriq-app/src/inference.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/inference.rs)
-- [crates/moriq-library/src/database/schema.sql](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/database/schema.sql)
-- [crates/moriq-library/src/database/migrations/migration_14.sql](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/database/migrations/migration_14.sql)
-- [crates/moriq-library/src/database/migrations/migration_15.sql](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/database/migrations/migration_15.sql)
-- [crates/moriq-library/src/database/migrations/migration_21.sql](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/database/migrations/migration_21.sql)
-</cite>
-
 ## 目录
 
 1. [引言](#引言)

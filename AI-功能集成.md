@@ -1,21 +1,5 @@
 # AI 功能集成
 
-<cite>
-**本文引用的文件**   
-- [crates/moriq-ai/src/lib.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ai/src/lib.rs)
-- [crates/moriq-ai/src/models.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ai/src/models.rs)
-- [crates/moriq-ai/src/llama.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ai/src/llama.rs)
-- [crates/moriq-ai/src/qwen_faces.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ai/src/qwen_faces.rs)
-- [crates/moriq-ai/src/runtime.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-ai/src/runtime.rs)
-- [crates/moriq-library/src/ai/qwen_faces.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/ai/qwen_faces.rs)
-- [crates/moriq-library/src/ai/similarity.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/ai/similarity.rs)
-- [crates/moriq-library/src/ai/analysis.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-library/src/ai/analysis.rs)
-- [crates/moriq-app/src/inference.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-app/src/inference.rs)
-- [crates/moriq-domain/src/ai.rs](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/crates/moriq-domain/src/ai.rs)
-- [scripts/prepare-ai-runtime.ps1](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/scripts/prepare-ai-runtime.ps1)
-- [scripts/ai-runtime-files.ps1](https://github.com/ShanGuoP/Moriq/blob/7a7a8e75e18bd90294e09cd422dd7ed5a04813a0/scripts/ai-runtime-files.ps1)
-</cite>
-
 ## 目录
 
 1. [引言](#引言)

@@ -1,11 +1,5 @@
 # Moriq Space Repo Wiki
 
-来源：Qoder Repo Wiki 快照 `8fbe02f6-57c2-4874-b725-1a8130851fd9`
-
-代码基线：`7a7a8e75e18bd90294e09cd422dd7ed5a04813a0`（分支 main，zh-CN）
-
-正文逐节照搬，只把引用改写为指向 [`ShanGuoP/Moriq`](https://github.com/ShanGuoP/Moriq) 对应提交的链接。
-
 ## 目录
 
 - [项目概览](https://github.com/ShanGuoP/Moriq/wiki/项目概览)
